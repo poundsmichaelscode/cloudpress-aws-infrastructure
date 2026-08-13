@@ -1,0 +1,39 @@
+# AWS credentials
+*.pem
+*.key
+.aws/
+credentials
+
+# WordPress secrets
+wp-config.php
+.env
+.env.*
+!.env.example
+
+# Terraform secrets/state
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+*.tfvars
+
+# Certificates
+*.crt
+*.cer
+*.p12
+*.pfx
+
+# OS files
+.DS_Store
+
+# Editors
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Backups/database dumps
+*.sql
+*.sql.gz
+*.tar.gz
